@@ -1,4 +1,4 @@
-# Guideline v0 · Nhóm N03 · Road v2.0 · Ngày …
+# Guideline v0 · Nhóm T050 · Road v2.0 · 04/12/2026
 
 > Tối đa một trang. Chỉ gán phần tử đường, **không gán xe, người**. Lớp ngoài bảng dưới: bỏ qua hoàn toàn.
 
