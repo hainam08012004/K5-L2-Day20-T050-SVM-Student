@@ -1,0 +1,3 @@
+CR-T050-01 - chờ duyệt - chuẩn bị gửi form lớp | R-LANE-01 | clip_086 f5-f49 | Bổ sung quy tắc nhận biết lane.color (yellow vs white) ban đêm và đối chiếu position/style (kappa=0.00, alpha=-0.451)
+CR-T050-02 - chờ duyệt - chuẩn bị gửi form lớp | R-TRK-02 | clip_086 f7-f16 | Làm rõ việc giữ cùng track ID (outside=1) khi vạch đứt bị xe che <= 10 frame và quy ước chuyển dashed/solid (ID switch=1, lane.style kappa=0.00)
+CR-T050-03 - chờ duyệt - chuẩn bị gửi form lớp | R-MARK-01 | clip_086 f13-f49 | Làm rõ điều kiện gán road_curb ban đêm (đoạn thấy >= 50 px, bám sát mép giao mặt đường-bó vỉa, lệch <= 5 px; F1 v0=0.06, lệch TB 19.6 px)

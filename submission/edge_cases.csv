@@ -1,1 +1,7 @@
 ec_id,clip,frame,description,choices,triage,rule_id,cr_id,status
+EC-01,clip_086,f5,Vạch phân làn giữa đường ban đêm bị ánh đèn vàng/trắng làm nhạt màu; p2 gán lane.color=yellow còn p3 gán lane.color=white (kappa=0.00; alpha=-0.451),yellow vs white,B,R-LANE-01,CR-T050-01,chờ duyệt
+EC-02,clip_086,f16,Vạch đứt bên phải bị xe đi qua che 9 frame (f7-f15 <= 10 frame) và gán nhầm style=solid/position=L1; p3 tách thành 2 track #0 và #2 gây 1 ID switch (1.59/100 track-frame),giữ ID cũ + dashed R1 vs tách track mới + solid L1,B,R-TRK-02,CR-T050-02,chờ duyệt
+EC-03,clip_086,f13,Bó vỉa ban đêm bị tối/xe máy che một phần nên p3 dừng gán ở f12 (13 track-frame) trong khi p2 gán đủ hai bên (92 track-frame; F1=0.06; lệch 19.6 px),gán cả đoạn lộ >= 50 px vs bỏ khi tối,B,R-MARK-01,CR-T050-03,chờ duyệt
+EC-04,clip_086,f34,Biển báo tròn ở lề phải ban đêm xa khung hình; p2 gán #4 traffic_sign (prohibitory) còn p3 bỏ qua do kích thước nhỏ/mờ (F1=0.00; FN=16),gán nếu cạnh ngắn >= 10 px và group=other nếu mờ vs không gán,C,R-SIGN-01,CR-T050-03,chờ duyệt
+EC-05,clip_164,f11,Pre-label và bản sửa clip_164 có hộp #0/#2/#3 nhảy > 84-200 px giữa hai frame (14 ứng viên QCV-21) do giữ chung ID khi camera cua nhanh hoặc đổi đối tượng,tách track mới khi đổi vật thể vs giữ 1 ID,A,R-TRK-01,,cần sửa ở v1
+EC-06,clip_152,f25,Bó vỉa phải ở frame 25 bị xe máy che phần giữa chỉ lộ hai đoạn hai bên trước khi thoáng hẳn từ frame 28,vẽ nối bật occluded=1 ở f25-f27 vs bắt đầu từ f28,B,R-TRK-02,,đã áp v0
