@@ -1,1 +1,64 @@
 label_id,clip,frame,track_id,label,qc_code,severity,rule_id,ambiguous_pending,note
+QC-01,clip_086,0,1,lane,,,,yes,xem frame video + check_tracks; quy tắc có CR chờ duyệt
+QC-02,clip_086,9,1,lane,,,,yes,xem frame video + check_tracks; quy tắc có CR chờ duyệt
+QC-03,clip_086,15,1,lane,,,,yes,xem frame video + check_tracks; quy tắc có CR chờ duyệt
+QC-04,clip_086,21,0,lane,,,,yes,xem frame video + check_tracks; quy tắc có CR chờ duyệt
+QC-05,clip_086,27,0,lane,,,,yes,xem frame video + check_tracks; quy tắc có CR chờ duyệt
+QC-06,clip_086,33,0,lane,,,,yes,xem frame video + check_tracks; quy tắc có CR chờ duyệt
+QC-07,clip_086,37,4,traffic_sign,,,,no,xem frame video + check_tracks
+QC-08,clip_086,43,4,traffic_sign,,,,no,xem frame video + check_tracks
+QC-09,clip_086,49,4,traffic_sign,,,,no,xem frame video + check_tracks
+QC-10,clip_152,3,0,traffic_sign,,,,no,"check_tracks tự động, chưa xem video"
+QC-11,clip_152,9,0,traffic_sign,,,,no,"check_tracks tự động, chưa xem video"
+QC-12,clip_152,26,1,road_curb,,,,no,"check_tracks tự động, chưa xem video"
+QC-13,clip_152,31,1,road_curb,,,,no,"check_tracks tự động, chưa xem video"
+QC-14,clip_152,37,1,road_curb,,,,no,"check_tracks tự động, chưa xem video"
+QC-15,clip_152,41,2,traffic_sign,,,,no,"check_tracks tự động, chưa xem video"
+QC-16,clip_152,44,1,road_curb,,,,no,"check_tracks tự động, chưa xem video"
+QC-17,clip_152,46,2,traffic_sign,,,,no,"check_tracks tự động, chưa xem video"
+QC-18,clip_152,49,2,traffic_sign,,,,no,"check_tracks tự động, chưa xem video"
+QC-19,clip_164,0,0,traffic_sign,,,,no,"check_tracks tự động, chưa xem video"
+QC-20,clip_164,2,4,road_curb,,,,no,"check_tracks tự động, chưa xem video"
+QC-21,clip_164,5,2,traffic_light,,,,no,"check_tracks tự động, chưa xem video"
+QC-22,clip_164,8,2,traffic_light,,,,no,"check_tracks tự động, chưa xem video"
+QC-23,clip_164,11,4,road_curb,,,,no,"check_tracks tự động, chưa xem video"
+QC-24,clip_164,37,3,traffic_sign,QCV-21,chính,R-TRK-01,no,"check_tracks tự động, chưa xem video; QCV-21 do check_tracks báo"
+QC-25,clip_164,41,5,road_curb,QCV-23,nhẹ,R-MARK-01,no,"check_tracks tự động, chưa xem video; QCV-23 do check_tracks báo"
+QC-26,clip_164,45,3,traffic_sign,QCV-21,chính,R-TRK-01,no,"check_tracks tự động, chưa xem video; QCV-21 do check_tracks báo"
+QC-27,clip_164,49,6,lane,QCV-23,nhẹ,R-LANE-01,no,"check_tracks tự động, chưa xem video; QCV-23 do check_tracks báo"
+QC-28,clip_198,0,0,road_curb,,,,no,"check_tracks tự động, chưa xem video"
+QC-29,clip_198,7,0,road_curb,,,,no,"check_tracks tự động, chưa xem video"
+QC-30,clip_198,14,1,road_curb,,,,no,"check_tracks tự động, chưa xem video"
+QC-31,clip_198,20,4,traffic_sign,,,,no,"check_tracks tự động, chưa xem video"
+QC-32,clip_198,25,1,road_curb,,,,no,"check_tracks tự động, chưa xem video"
+QC-33,clip_198,29,3,traffic_sign,,,,no,"check_tracks tự động, chưa xem video"
+QC-34,clip_198,34,4,traffic_sign,,,,no,"check_tracks tự động, chưa xem video"
+QC-35,clip_198,40,4,traffic_sign,,,,no,"check_tracks tự động, chưa xem video"
+QC-36,clip_198,49,1,road_curb,QCV-23,nhẹ,R-MARK-01,no,"check_tracks tự động, chưa xem video; QCV-23 do check_tracks báo"
+QC-37,clip_308,0,0,lane,,,,no,"check_tracks tự động, chưa xem video"
+QC-38,clip_308,6,0,lane,,,,no,"check_tracks tự động, chưa xem video"
+QC-39,clip_308,12,1,lane,,,,no,"check_tracks tự động, chưa xem video"
+QC-40,clip_308,18,1,lane,,,,no,"check_tracks tự động, chưa xem video"
+QC-41,clip_308,25,0,lane,,,,no,"check_tracks tự động, chưa xem video"
+QC-42,clip_308,31,0,lane,,,,no,"check_tracks tự động, chưa xem video"
+QC-43,clip_308,37,0,lane,,,,no,"check_tracks tự động, chưa xem video"
+QC-44,clip_308,43,1,lane,,,,no,"check_tracks tự động, chưa xem video"
+QC-45,clip_308,49,1,lane,,,,no,"check_tracks tự động, chưa xem video"
+QC-46,clip_349,0,0,traffic_light,,,,no,"check_tracks tự động, chưa xem video"
+QC-47,clip_349,6,2,traffic_sign,,,,no,"check_tracks tự động, chưa xem video"
+QC-48,clip_349,12,6,traffic_sign,,,,no,"check_tracks tự động, chưa xem video"
+QC-49,clip_349,19,0,traffic_light,,,,no,"check_tracks tự động, chưa xem video"
+QC-50,clip_349,25,2,traffic_sign,,,,no,"check_tracks tự động, chưa xem video"
+QC-51,clip_349,31,7,traffic_light,,,,no,"check_tracks tự động, chưa xem video"
+QC-52,clip_349,38,1,traffic_sign,,,,no,"check_tracks tự động, chưa xem video"
+QC-53,clip_349,44,3,traffic_sign,,,,no,"check_tracks tự động, chưa xem video"
+QC-54,clip_349,49,7,traffic_light,,,,no,"check_tracks tự động, chưa xem video"
+QC-55,clip_354,0,0,traffic_light,,,,no,xem frame video + check_tracks
+QC-56,clip_354,6,2,traffic_light,,,,no,xem frame video + check_tracks
+QC-57,clip_354,13,0,traffic_light,,,,no,xem frame video + check_tracks
+QC-58,clip_354,19,0,traffic_light,,,,no,xem frame video + check_tracks
+QC-59,clip_354,23,3,traffic_light,,,,no,xem frame video + check_tracks
+QC-60,clip_354,30,0,traffic_light,,,,no,xem frame video + check_tracks
+QC-61,clip_354,36,2,traffic_light,,,,no,xem frame video + check_tracks
+QC-62,clip_354,43,0,traffic_light,,,,no,xem frame video + check_tracks
+QC-63,clip_354,49,2,traffic_light,,,,no,xem frame video + check_tracks
